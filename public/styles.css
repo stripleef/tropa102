@@ -1,16 +1,17 @@
 :root {
-  --stone: #f4f3ee;
-  --stone-deep: #eae8e0;
+  --stone: #f9faf8;
+  --stone-deep: #eef3ef;
+  --sage-soft: #edf5f0;
   --white: #ffffff;
-  --obsidian: #071e17;
-  --obsidian-2: #0d2b22;
-  --emerald: #135a40;
+  --obsidian: #0f4c38;
+  --obsidian-2: #146349;
+  --emerald: #13684b;
   --gold: #f2b830;
   --gold-hover: #f7c954;
-  --ink: #131816;
-  --muted: #59655f;
-  --line-light: rgba(19, 24, 22, 0.12);
-  --line-dark: rgba(255, 255, 255, 0.13);
+  --ink: #131c18;
+  --muted: #52635b;
+  --line-light: rgba(15, 76, 56, 0.12);
+  --line-dark: rgba(255, 255, 255, 0.16);
   --radius: 18px;
   --radius-pill: 999px;
   --font-display: 'Geologica', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -87,7 +88,7 @@ textarea {
 
 .site-header.is-scrolled {
   padding: 13px 0;
-  background: rgba(244, 243, 238, 0.94);
+  background: rgba(249, 250, 248, 0.94);
   backdrop-filter: blur(14px);
   color: var(--ink);
   border-bottom-color: var(--line-light);
@@ -657,11 +658,16 @@ textarea {
   line-height: 1.55;
 }
 
-/* 02 / EDITORIAL PHOTO LOOKBOOK */
+/* 02 / EDITORIAL PHOTO LOOKBOOK (UNIFIED LIGHT WHITE-GREEN) */
+.section-routes {
+  background: var(--stone);
+  border-top: 1px solid var(--line-light);
+}
+
 .section-head-routes {
   align-items: flex-end;
   padding-bottom: 36px;
-  border-bottom: 1px solid var(--line-dark);
+  border-bottom: 1px solid var(--line-light);
 }
 
 .routes-statement {
@@ -669,7 +675,7 @@ textarea {
   max-width: 500px;
   font-size: 16px;
   line-height: 1.55;
-  color: rgba(255, 255, 255, 0.72);
+  color: var(--muted);
 }
 
 .routes-statement span {
@@ -677,7 +683,7 @@ textarea {
   font-family: var(--font-display);
   font-size: 19px;
   font-weight: 600;
-  color: #ffffff;
+  color: var(--obsidian);
   margin-bottom: 4px;
 }
 
@@ -701,9 +707,9 @@ textarea {
   width: 100%;
   padding: 20px 4px;
   border: 0;
-  border-bottom: 1px solid var(--line-dark);
+  border-bottom: 1px solid var(--line-light);
   background: transparent;
-  color: rgba(255, 255, 255, 0.62);
+  color: var(--muted);
   text-align: left;
   cursor: pointer;
   transition: color 0.22s ease, padding-left 0.25s ease, border-color 0.22s ease;
@@ -711,9 +717,9 @@ textarea {
 
 .route-row:hover,
 .route-row.is-active {
-  color: #ffffff;
+  color: var(--ink);
   padding-left: 14px;
-  border-bottom-color: var(--gold);
+  border-bottom-color: var(--emerald);
 }
 
 .row-title {
@@ -725,21 +731,24 @@ textarea {
 }
 
 .route-row-custom .row-title {
-  color: #f4d88c;
+  color: var(--emerald);
 }
 
 .route-row.is-active .row-title {
-  color: var(--gold);
+  color: var(--obsidian);
 }
 
 .row-meta {
   font-size: 13px;
-  color: rgba(255, 255, 255, 0.5);
+  color: var(--muted);
+  opacity: 0.78;
   white-space: nowrap;
 }
 
 .route-row.is-active .row-meta {
-  color: rgba(255, 255, 255, 0.88);
+  color: var(--emerald);
+  opacity: 1;
+  font-weight: 500;
 }
 
 .lookbook-stage {
@@ -752,7 +761,7 @@ textarea {
   aspect-ratio: 16 / 10;
   border-radius: var(--radius);
   overflow: hidden;
-  background: var(--obsidian-2);
+  background: var(--stone-deep);
 }
 
 .lookbook-img {
@@ -769,7 +778,7 @@ textarea {
 .lookbook-photo-gradient {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(7, 30, 23, 0.05) 35%, rgba(7, 30, 23, 0.85) 100%);
+  background: linear-gradient(180deg, rgba(15, 76, 56, 0.04) 40%, rgba(10, 44, 33, 0.82) 100%);
 }
 
 .lookbook-photo-caption {
@@ -807,7 +816,7 @@ textarea {
   grid-template-columns: 1fr 1fr;
   gap: 20px;
   padding-bottom: 16px;
-  border-bottom: 1px solid var(--line-dark);
+  border-bottom: 1px solid var(--line-light);
 }
 
 .metric-label {
@@ -815,20 +824,20 @@ textarea {
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: rgba(255, 255, 255, 0.55);
+  color: var(--muted);
   margin-bottom: 4px;
 }
 
 .lookbook-metrics strong {
   font-size: 15.5px;
   font-weight: 600;
-  color: #ffffff;
+  color: var(--ink);
 }
 
 .lookbook-desc {
   margin: 0;
   font-size: 15px;
-  color: rgba(255, 255, 255, 0.78);
+  color: var(--muted);
   line-height: 1.58;
 }
 
@@ -836,7 +845,7 @@ textarea {
   justify-self: start;
 }
 
-/* 03 / MONOLITHIC BOOKING (BEFORE FAQ) */
+/* 03 / MONOLITHIC BOOKING (UNIFIED LIGHT WHITE-GREEN) */
 .booking-monolith {
   display: grid;
   grid-template-columns: 0.92fr 1.08fr;
@@ -844,14 +853,16 @@ textarea {
   overflow: hidden;
   border: 1px solid var(--line-light);
   background: var(--white);
+  box-shadow: 0 20px 50px -28px rgba(15, 76, 56, 0.16);
 }
 
 .booking-summary {
-  background: var(--obsidian);
-  color: #ffffff;
+  background: var(--sage-soft);
+  color: var(--ink);
   padding: 52px;
   display: flex;
   flex-direction: column;
+  border-right: 1px solid var(--line-light);
 }
 
 .booking-heading {
@@ -861,24 +872,18 @@ textarea {
   font-weight: 600;
   letter-spacing: -0.025em;
   line-height: 1.12;
-}
-
-.booking-heading em {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-weight: 500;
-  color: #f8eed7;
+  color: var(--obsidian);
 }
 
 .booking-lead {
   margin: 0 0 34px;
   font-size: 15px;
-  color: rgba(255, 255, 255, 0.76);
+  color: var(--muted);
   line-height: 1.6;
 }
 
 .summary-grid {
-  border-top: 1px solid var(--line-dark);
+  border-top: 1px solid var(--line-light);
   margin-bottom: 36px;
 }
 
@@ -888,19 +893,19 @@ textarea {
   align-items: baseline;
   gap: 16px;
   padding: 14px 0;
-  border-bottom: 1px solid var(--line-dark);
+  border-bottom: 1px solid var(--line-light);
   font-size: 14px;
 }
 
 .summary-row span {
-  color: rgba(255, 255, 255, 0.56);
+  color: var(--muted);
   white-space: nowrap;
 }
 
 .summary-row strong {
   text-align: right;
   font-weight: 600;
-  color: #ffffff;
+  color: var(--ink);
   word-break: break-word;
 }
 
@@ -915,14 +920,18 @@ textarea {
   font-size: 11.5px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.52);
+  color: var(--muted);
 }
 
 .direct-phone {
   font-family: var(--font-display);
   font-size: 22px;
   font-weight: 700;
-  color: var(--gold);
+  color: var(--obsidian);
+}
+
+.direct-phone:hover {
+  color: var(--emerald);
 }
 
 .direct-links {
@@ -935,18 +944,19 @@ textarea {
 }
 
 .direct-links a {
-  color: #ffffff;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  color: var(--emerald);
+  font-weight: 600;
+  border-bottom: 1px solid rgba(19, 104, 75, 0.35);
   padding-bottom: 1px;
 }
 
 .direct-links a:hover {
-  color: var(--gold);
-  border-bottom-color: var(--gold);
+  color: var(--obsidian);
+  border-bottom-color: var(--obsidian);
 }
 
 .direct-hours {
-  color: rgba(255, 255, 255, 0.55);
+  color: var(--muted);
 }
 
 .booking-form {
@@ -1168,9 +1178,18 @@ textarea {
 
 /* FOOTER */
 .site-footer {
-  background: var(--obsidian);
-  color: rgba(255, 255, 255, 0.78);
+  background: var(--sage-soft);
+  border-top: 1px solid var(--line-light);
+  color: var(--muted);
   padding: 34px 0 42px;
+}
+
+.site-footer .brand {
+  color: var(--obsidian);
+}
+
+.site-footer .brand-code {
+  color: var(--emerald);
 }
 
 .footer-inner {
@@ -1191,7 +1210,7 @@ textarea {
 .footer-phone {
   font-family: var(--font-display);
   font-weight: 600;
-  color: var(--gold);
+  color: var(--obsidian);
 }
 
 /* MOBILE STICKY BAR (HIDDEN ON DESKTOP) */
@@ -1256,6 +1275,10 @@ textarea {
   .booking-summary,
   .booking-form {
     padding: 32px 22px;
+  }
+  .booking-summary {
+    border-right: 0;
+    border-bottom: 1px solid var(--line-light);
   }
   .showcase-bar {
     flex-wrap: wrap;
