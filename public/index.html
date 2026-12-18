@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ТРОПА · 102 — Поездки из Уфы по Башкирии и всей России</title>
+    <meta
+      name="description"
+      content="ТРОПА · 102: заказ комфортабельных микроавтобусов в Уфе для поездок по всей России, на сплавы, базы отдыха, в санатории, горы и аэропорт."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="ТРОПА · 102 — Поездки из Уфы по Башкирии и всей России" />
+    <meta
+      property="og:description"
+      content="Микроавтобусы до 20 мест с прицепом под снаряжение. Сплавы, горы, санатории, базы отдыха и любые маршруты по России."
+    />
+    <meta property="og:image" content="./images/routes/nugush.jpg" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css?v=10" />
+  </head>
+  <body>
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="ТРОПА 102">
+          <svg class="brand-mark-svg" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <path d="M5 21C8.5 10 18.5 18 23 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="5" cy="21" r="2.1" fill="currentColor" opacity="0.65"/>
+            <circle cx="23" cy="7" r="2.9" fill="#F2B830"/>
+          </svg>
+          <span class="brand-wordmark">ТРОПА <span class="brand-sep">·</span> <span class="brand-code">102</span></span>
+        </a>
+
+        <div class="header-right">
+          <nav class="nav-links" aria-label="Основная навигация">
+            <a href="#fleet">Автопарк</a>
+            <a href="#routes">Направления</a>
+            <a href="#faq">Вопросы</a>
+          </nav>
+          <a href="tel:+79170000000" class="header-phone">+7 (917) 000-00-00</a>
+          <a href="#booking" class="btn btn-pill btn-header">Забронировать</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- FULL-BLEED HERO -->
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true">
+          <video
+            id="heroVideo1"
+            class="hero-video is-active"
+            src="./video/hero-1.mp4"
+            autoplay
+            muted
+            playsinline
+            preload="auto"
+            poster="./images/sprinter-river.jpg"
+          ></video>
+          <video
+            id="heroVideo2"
+            class="hero-video"
+            src="./video/hero-2.mp4"
+            muted
+            playsinline
+            preload="auto"
+            poster="./images/crafter-forest.jpg"
+          ></video>
+          <div class="hero-overlay"></div>
+        </div>
+
+        <div class="container hero-stage">
+          <div class="hero-content">
+            <h1 class="hero-title">
+              Из Уфы — по Башкирии<br />
+              и всей России
+            </h1>
+            <p class="hero-subtitle">
+              Микроавтобусы для любых поездок: в другой город, на сплав, в
+              санаторий, на турбазу, в аэропорт или на природу. Есть
+              вместительный прицеп под багаж и снаряжение.
+            </p>
+            <div class="hero-cta">
+              <a href="#booking" class="btn btn-gold">Забронировать автобус</a>
+              <a href="#fleet" class="hero-link">Смотреть автопарк ↓</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01 / FLAGSHIP FLEET SHOWCASE -->
+      <section class="section section-stone" id="fleet">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <div class="section-index">01 / АВТОПАРК</div>
+              <h2 class="section-title">Наши машины для любых маршрутов</h2>
+            </div>
+            <p class="section-desc">
+              Собственная техника в Уфе. Выберите автомобиль, чтобы рассмотреть
+              кузов, салон и характеристики.
+            </p>
+          </div>
+
+          <div class="fleet-tabs reveal" role="tablist" aria-label="Выбор автомобиля">
+            <button type="button" class="fleet-tab is-active" data-vehicle="crafter" role="tab" aria-selected="true">
+              <span class="tab-num">01</span>
+              <span class="tab-name">Volkswagen Crafter</span>
+              <span class="tab-meta">до 20 мест · с прицепом</span>
+            </button>
+            <button type="button" class="fleet-tab" data-vehicle="sprinter" role="tab" aria-selected="false">
+              <span class="tab-num">02</span>
+              <span class="tab-name">Mercedes-Benz Sprinter</span>
+              <span class="tab-meta">до 20 мест · туристический</span>
+            </button>
+            <button type="button" class="fleet-tab" data-vehicle="boxer" role="tab" aria-selected="false">
+              <span class="tab-num">03</span>
+              <span class="tab-name">Peugeot Boxer</span>
+              <span class="tab-meta">до 20 мест · город и межгород</span>
+            </button>
+          </div>
+
+          <div class="fleet-showcase reveal">
+            <div class="showcase-visual">
+              <div class="showcase-main-frame">
+                <img
+                  id="showcaseMainImg"
+                  src="./images/crafter-forest.jpg"
+                  alt="Volkswagen Crafter"
+                />
+              </div>
+              <div class="showcase-bar">
+                <div class="showcase-thumbs" id="showcaseThumbs"></div>
+                <div class="showcase-nav" aria-label="Листать автопарк">
+                  <button type="button" class="nav-circle" id="prevVehicleBtn" aria-label="Предыдущий автобус">←</button>
+                  <button type="button" class="nav-circle" id="nextVehicleBtn" aria-label="Следующий автобус">→</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="showcase-details">
+              <div class="showcase-kicker" id="showcaseKicker">ЭКСПЕДИЦИОННЫЙ КЛАСС</div>
+              <h3 class="showcase-name" id="showcaseName">Volkswagen Crafter</h3>
+              <p class="showcase-desc" id="showcaseDesc">
+                Лучший выбор для сплавов, горных походов и дальних выездов:
+                вместительный крытый прицеп забирает на себя катамараны,
+                палатки и крупные рюкзаки, оставляя салон свободным.
+              </p>
+
+              <dl class="showcase-specs" id="showcaseSpecs">
+                <div class="spec-row">
+                  <dt>Вместимость</dt>
+                  <dd>до 20 пассажиров</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Багаж</dt>
+                  <dd>Крытый прицеп + верхние полки</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Салон</dt>
+                  <dd>Кожаные кресла, ремни, климат</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Подходит для</dt>
+                  <dd>Сплавов, межгорода, больших групп</dd>
+                </div>
+              </dl>
+
+              <div class="showcase-actions">
+                <button
+                  type="button"
+                  class="btn btn-dark"
+                  id="selectShowcaseBusBtn"
+                  data-bus-value="Volkswagen Crafter (до 20 мест, с прицепом)"
+                >
+                  Выбрать этот автобус →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ARCHITECTURAL GUARANTEES STRIP -->
+      <section class="guarantees-strip" aria-label="Условия работы">
+        <div class="container">
+          <div class="guarantees-grid reveal">
+            <div class="guarantee-item">
+              <div class="guarantee-kicker">СТОИМОСТЬ</div>
+              <div class="guarantee-title">От 1 800 ₽/час · от 45 ₽/км</div>
+              <p>
+                Расчёт за 15 минут. Фиксируем итоговую цену до выезда — без
+                скрытых доплат на месте.
+              </p>
+            </div>
+            <div class="guarantee-item">
+              <div class="guarantee-kicker">БЕЗОПАСНОСТЬ</div>
+              <div class="guarantee-title">Лицензия и страховка ОСГОП</div>
+              <p>
+                Каждый пассажир застрахован. Обязательный техосмотр машин и
+                предрейсовый контроль.
+              </p>
+            </div>
+            <div class="guarantee-item">
+              <div class="guarantee-kicker">ОПЛАТА</div>
+              <div class="guarantee-title">Наличные, карта или безнал</div>
+              <p>
+                Работаем с частными группами и организациями: договор, счёт и
+                закрывающие документы.
+              </p>
+            </div>
+            <div class="guarantee-item">
+              <div class="guarantee-kicker">СВОЙ ПАРК С 2018 Г.</div>
+              <div class="guarantee-title">Напрямую без посредников</div>
+              <p>
+                Собственные автобусы в Уфе. Знаете конкретную машину и
+                водителя ещё до посадки.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 / INTERACTIVE EDITORIAL PHOTO LOOKBOOK (REPLACES STICK MAP) -->
+      <section class="section section-obsidian" id="routes">
+        <div class="container">
+          <div class="section-head section-head-light section-head-routes reveal">
+            <div>
+              <div class="section-index section-index-gold">02 / НАПРАВЛЕНИЯ</div>
+              <h2 class="section-title">По Башкирии и всей России</h2>
+            </div>
+            <p class="routes-statement">
+              <span>Возим по всей стране — не только по этому списку.</span>
+              Поедем в любой город, деревню, санаторий, на базу отдыха или к реке.
+            </p>
+          </div>
+
+          <div class="lookbook-layout reveal">
+            <div class="route-list" role="list">
+              <button type="button" class="route-row is-active" data-route-id="belaya" role="listitem">
+                <span class="row-title">Река Белая</span>
+                <span class="row-meta">220 км · сплавы</span>
+              </button>
+              <button type="button" class="route-row" data-route-id="aigir" role="listitem">
+                <span class="row-title">Айгир</span>
+                <span class="row-meta">190 км · горы и скалы</span>
+              </button>
+              <button type="button" class="route-row" data-route-id="inzer" role="listitem">
+                <span class="row-title">Инзер</span>
+                <span class="row-meta">170 км · река и походы</span>
+              </button>
+              <button type="button" class="route-row" data-route-id="nugush" role="listitem">
+                <span class="row-title">Нугуш</span>
+                <span class="row-meta">260 км · водохранилище</span>
+              </button>
+              <button type="button" class="route-row" data-route-id="pavlovka" role="listitem">
+                <span class="row-title">Павловка</span>
+                <span class="row-meta">120 км · турбазы</span>
+              </button>
+              <button type="button" class="route-row" data-route-id="yuryuzan" role="listitem">
+                <span class="row-title">Юрюзань и Ай</span>
+                <span class="row-meta">210 км · катамараны</span>
+              </button>
+              <button type="button" class="route-row route-row-custom" data-route-id="custom" role="listitem">
+                <span class="row-title">+ Свой маршрут</span>
+                <span class="row-meta">любая точка · вся РФ</span>
+              </button>
+            </div>
+
+            <div class="lookbook-stage">
+              <div class="lookbook-photo-wrap">
+                <img
+                  id="lookbookImg"
+                  class="lookbook-img"
+                  src="./images/routes/belaya.jpg?v=2"
+                  alt="Река Белая в Башкирии"
+                />
+                <div class="lookbook-photo-gradient"></div>
+                <div class="lookbook-photo-caption">
+                  <span id="lookbookBadge">БАШКОРТОСТАН · ~220 КМ ОТ УФЫ</span>
+                  <strong id="lookbookHeadline">Река Белая</strong>
+                </div>
+              </div>
+
+              <div class="lookbook-footer">
+                <div class="lookbook-metrics">
+                  <div>
+                    <span class="metric-label">В пути</span>
+                    <strong id="inspectorTime">3.5 часа</strong>
+                  </div>
+                  <div>
+                    <span class="metric-label">Рекомендуем</span>
+                    <strong id="inspectorBus">VW Crafter с прицепом</strong>
+                  </div>
+                </div>
+                <p class="lookbook-desc" id="inspectorDesc">
+                  Заброска группы с катамаранами, рафтами и палатками к старту
+                  сплава по Белой и встреча машины на точке финиша.
+                </p>
+                <button type="button" class="btn btn-gold" id="useRouteBtn">
+                  Выбрать этот маршрут →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 / MONOLITHIC EXECUTIVE BOOKING (NOW BEFORE FAQ, ZERO DASHED COUPON / BARCODE) -->
+      <section class="section section-stone" id="booking">
+        <div class="container">
+          <div class="booking-monolith reveal">
+            <div class="booking-summary">
+              <div class="section-index section-index-gold">03 / БРОНИРОВАНИЕ</div>
+              <h2 class="booking-heading">Оформление трансфера</h2>
+              <p class="booking-lead">
+                Оставьте контакты и примерный маршрут — заявка сразу уйдёт в
+                Telegram диспетчеру, и мы перезвоним для точного расчёта. Поедем
+                по любому вашему маршруту по Башкирии и России.
+              </p>
+
+              <div class="summary-grid">
+                <div class="summary-row">
+                  <span>Направление</span>
+                  <strong id="ticketRoutePreview">Любой ваш маршрут из Уфы</strong>
+                </div>
+                <div class="summary-row">
+                  <span>Транспорт</span>
+                  <strong id="ticketBusPreview">Любой подходящий</strong>
+                </div>
+                <div class="summary-row">
+                  <span>Дата и группа</span>
+                  <strong id="ticketMetaPreview">По согласованию</strong>
+                </div>
+                <div class="summary-row" id="ticketCommentWrap" style="display: none">
+                  <span>Пожелания</span>
+                  <strong id="ticketCommentPreview"></strong>
+                </div>
+              </div>
+
+              <div class="booking-direct">
+                <span class="direct-caption">Или свяжитесь напрямую</span>
+                <a href="tel:+79170000000" class="direct-phone">+7 (917) 000-00-00</a>
+                <div class="direct-links">
+                  <a href="https://t.me/tropa102_ufa" target="_blank" rel="noopener">Telegram</a>
+                  <a href="https://wa.me/79170000000" target="_blank" rel="noopener">WhatsApp</a>
+                  <span class="direct-hours">г. Уфа · 08:00 — 22:00</span>
+                </div>
+              </div>
+            </div>
+
+            <form class="booking-form" id="bookingForm" novalidate>
+              <div class="form-title">Ваши контакты и маршрут</div>
+
+              <input
+                type="text"
+                name="website"
+                class="hp-field"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+              />
+
+              <div class="u-field">
+                <label for="fullName">Имя и фамилия</label>
+                <input
+                  id="fullName"
+                  name="fullName"
+                  type="text"
+                  placeholder="Например: Артур Сафиуллин"
+                  required
+                />
+              </div>
+
+              <div class="u-field">
+                <label for="phone">Номер телефона</label>
+                <input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  placeholder="+7 (999) 000-00-00"
+                  required
+                />
+              </div>
+
+              <div class="u-field">
+                <label for="route">Маршрут (любой — по Башкирии и всей России)</label>
+                <input
+                  id="route"
+                  name="route"
+                  type="text"
+                  placeholder="Например: Уфа — Казань или своя точка"
+                  required
+                />
+              </div>
+
+              <div class="u-field">
+                <label for="busName">Автобус</label>
+                <select id="busName" name="busName">
+                  <option value="Любой подходящий">Любой подходящий</option>
+                  <option value="Volkswagen Crafter (до 20 мест, с прицепом)">
+                    Volkswagen Crafter (до 20 мест, с прицепом)
+                  </option>
+                  <option value="Mercedes-Benz Sprinter (до 20 мест)">
+                    Mercedes-Benz Sprinter (до 20 мест)
+                  </option>
+                  <option value="Peugeot Boxer (до 20 мест)">
+                    Peugeot Boxer (до 20 мест)
+                  </option>
+                </select>
+              </div>
+
+              <div class="u-row">
+                <div class="u-field">
+                  <label for="date">Примерная дата</label>
+                  <input id="date" name="date" type="date" />
+                </div>
+                <div class="u-field">
+                  <label for="passengers">Человек</label>
+                  <input
+                    id="passengers"
+                    name="passengers"
+                    type="number"
+                    min="1"
+                    max="60"
+                    placeholder="16"
+                  />
+                </div>
+              </div>
+
+              <div class="u-field">
+                <label for="comment">Комментарии и пожелания</label>
+                <textarea
+                  id="comment"
+                  name="comment"
+                  rows="2"
+                  placeholder="Куда именно ехать, откуда забрать по Уфе, нужно ли место под снаряжение..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-gold btn-full btn-submit" id="submitBtn">
+                Забронировать автобус →
+              </button>
+
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 / FAQ (NOW AFTER BOOKING, ABOVE FOOTER) -->
+      <section class="section section-faq" id="faq">
+        <div class="container faq-layout reveal">
+          <div class="faq-intro">
+            <div class="section-index">04 / ЧАСТЫЕ ВОПРОСЫ</div>
+            <h2 class="section-title">Условия поездки и оплаты</h2>
+            <p class="faq-lead">
+              Коротко о главном перед заказом. Если нужно обсудить нестандартный
+              маршрут или поездку в другой регион — просто напишите об этом в
+              заявке выше.
+            </p>
+          </div>
+
+          <div class="faq-list" id="faqList">
+            <div class="faq-item is-open">
+              <button type="button" class="faq-trigger" aria-expanded="true">
+                <span>Как рассчитывается стоимость поездки?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel">
+                <p>
+                  По Уфе действует почасовая ставка (от 1 800 ₽/час, минимум 3
+                  часа), по Башкирии и России — расчёт по километражу (от 45
+                  ₽/км) с учётом времени ожидания. Точную сумму называем сразу
+                  после заявки и не меняем её в пути.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Как работает заброска на 2–3-дневный сплав?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel">
+                <p>
+                  Возможны два варианта: либо мы привозим группу на старт,
+                  уезжаем и возвращаемся ровно ко времени финиша, либо водитель
+                  с автобусом остаётся ждать на точке финиша (удобно для
+                  дальнего выезда).
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Поместится ли снаряжение, катамараны и палатки?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel">
+                <p>
+                  Да. У Volkswagen Crafter есть вместительный крытый прицеп —
+                  туда убираются рафты, катамараны в чехлах, палатки, столы и
+                  крупные рюкзаки. Салон остаётся свободным для пассажиров.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Можно ли собрать людей с нескольких адресов по Уфе?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel">
+                <p>
+                  Да, заранее согласуем 2–4 удобные точки сбора по городу и
+                  развоз обратно после возвращения. Укажите примерные районы в
+                  поле «Комментарии и пожелания».
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Работаете ли с организациями и по безналичному расчёту?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel">
+                <p>
+                  Да, оформляем договор, выставляем счёт и предоставляем
+                  закрывающие документы. Перевозки выполняются по лицензии со
+                  страховкой пассажиров ОСГОП.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a href="#top" class="brand brand-footer" aria-label="ТРОПА 102">
+          <svg class="brand-mark-svg" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <path d="M5 21C8.5 10 18.5 18 23 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="5" cy="21" r="2.1" fill="currentColor" opacity="0.65"/>
+            <circle cx="23" cy="7" r="2.9" fill="#F2B830"/>
+          </svg>
+          <span class="brand-wordmark">ТРОПА <span class="brand-sep">·</span> <span class="brand-code">102</span></span>
+        </a>
+        <div class="footer-right">
+          <a href="tel:+79170000000" class="footer-phone">+7 (917) 000-00-00</a>
+          <div class="footer-copy">
+            Пассажирские перевозки и трансферы · Уфа и вся Россия
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- MOBILE STICKY BAR -->
+    <div class="mobile-bar" role="region" aria-label="Быстрые действия">
+      <a href="tel:+79170000000" class="mobile-bar-call">Позвонить</a>
+      <a href="#booking" class="mobile-bar-book">Забронировать</a>
+    </div>
+
+    <script src="./app.js?v=10"></script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "ufa-bus-transfer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Сайт заказа туристических микроавтобусов и трансферов из Уфы с отправкой заявок в Telegram",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
