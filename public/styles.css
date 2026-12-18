@@ -1,17 +1,18 @@
 :root {
-  --stone: #f9faf8;
-  --stone-deep: #eef3ef;
-  --sage-soft: #edf5f0;
+  --stone: #f8fbf9;
+  --stone-deep: #e6f2eb;
+  --sage-soft: #e5f5ec;
   --white: #ffffff;
-  --obsidian: #0f4c38;
-  --obsidian-2: #146349;
-  --emerald: #13684b;
-  --gold: #f2b830;
-  --gold-hover: #f7c954;
-  --ink: #131c18;
-  --muted: #52635b;
-  --line-light: rgba(15, 76, 56, 0.12);
-  --line-dark: rgba(255, 255, 255, 0.16);
+  --obsidian: #0a5e39;
+  --obsidian-2: #0f7a4b;
+  --emerald: #0e8250;
+  --emerald-vivid: #139b60;
+  --gold: #f5bf2e;
+  --gold-hover: #fbd050;
+  --ink: #111c16;
+  --muted: #4b6156;
+  --line-light: rgba(14, 130, 80, 0.14);
+  --line-dark: rgba(255, 255, 255, 0.18);
   --radius: 18px;
   --radius-pill: 999px;
   --font-display: 'Geologica', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -211,8 +212,8 @@ textarea {
 }
 
 .site-header.is-scrolled .btn-header {
-  background: var(--obsidian);
-  border-color: var(--obsidian);
+  background: linear-gradient(135deg, var(--emerald-vivid) 0%, var(--obsidian) 100%);
+  border-color: transparent;
   color: #ffffff;
 }
 
@@ -232,15 +233,17 @@ textarea {
 }
 
 .btn-dark {
-  background: var(--obsidian);
+  background: linear-gradient(135deg, var(--emerald-vivid) 0%, var(--obsidian) 100%);
   color: #ffffff;
   padding: 15px 28px;
   border-radius: var(--radius-pill);
   font-size: 14.5px;
+  box-shadow: 0 10px 26px -10px rgba(14, 130, 80, 0.5);
 }
 
 .btn-dark:hover {
-  background: var(--emerald);
+  background: linear-gradient(135deg, #16b06d 0%, var(--emerald) 100%);
+  box-shadow: 0 14px 30px -8px rgba(14, 130, 80, 0.62);
 }
 
 .btn-full {
@@ -358,14 +361,20 @@ textarea {
 }
 
 .section-index {
-  font-size: 11.5px;
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--sage-soft);
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.16em;
-  color: var(--emerald);
-  margin-bottom: 12px;
+  letter-spacing: 0.14em;
+  color: var(--obsidian);
+  margin-bottom: 14px;
 }
 
-.section-index-gold {
+.section-index-on-green {
+  background: rgba(255, 255, 255, 0.14);
   color: var(--gold);
 }
 
@@ -422,8 +431,8 @@ textarea {
   left: 0;
   right: 24px;
   bottom: -1px;
-  height: 2px;
-  background: var(--obsidian);
+  height: 3px;
+  background: var(--emerald-vivid);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
@@ -431,7 +440,7 @@ textarea {
 
 .fleet-tab:hover,
 .fleet-tab.is-active {
-  color: var(--ink);
+  color: var(--obsidian);
 }
 
 .fleet-tab.is-active::after {
@@ -612,10 +621,10 @@ textarea {
   text-align: right;
 }
 
-/* GUARANTEES STRIP */
+/* GUARANTEES STRIP (VIBRANT EMERALD BAND) */
 .guarantees-strip {
-  background: var(--stone);
-  border-top: 1px solid var(--line-light);
+  background: linear-gradient(135deg, #108853 0%, #0a613b 100%);
+  color: #ffffff;
 }
 
 .guarantees-grid {
@@ -624,8 +633,8 @@ textarea {
 }
 
 .guarantee-item {
-  padding: 46px 28px 46px 0;
-  border-right: 1px solid var(--line-light);
+  padding: 44px 28px 44px 0;
+  border-right: 1px solid var(--line-dark);
   margin-right: 28px;
 }
 
@@ -639,7 +648,7 @@ textarea {
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.14em;
-  color: var(--emerald);
+  color: var(--gold);
   margin-bottom: 10px;
 }
 
@@ -649,12 +658,13 @@ textarea {
   font-weight: 700;
   line-height: 1.25;
   margin-bottom: 8px;
+  color: #ffffff;
 }
 
 .guarantee-item p {
   margin: 0;
   font-size: 14px;
-  color: var(--muted);
+  color: rgba(255, 255, 255, 0.84);
   line-height: 1.55;
 }
 
@@ -705,21 +715,24 @@ textarea {
   justify-content: space-between;
   gap: 16px;
   width: 100%;
-  padding: 20px 4px;
+  padding: 18px 12px;
   border: 0;
   border-bottom: 1px solid var(--line-light);
+  border-radius: 10px;
   background: transparent;
   color: var(--muted);
   text-align: left;
   cursor: pointer;
-  transition: color 0.22s ease, padding-left 0.25s ease, border-color 0.22s ease;
+  transition: color 0.22s ease, padding-left 0.25s ease, background-color 0.22s ease,
+    border-color 0.22s ease;
 }
 
 .route-row:hover,
 .route-row.is-active {
-  color: var(--ink);
-  padding-left: 14px;
-  border-bottom-color: var(--emerald);
+  color: var(--obsidian);
+  padding-left: 18px;
+  background: var(--sage-soft);
+  border-bottom-color: var(--emerald-vivid);
 }
 
 .row-title {
@@ -845,7 +858,7 @@ textarea {
   justify-self: start;
 }
 
-/* 03 / MONOLITHIC BOOKING (UNIFIED LIGHT WHITE-GREEN) */
+/* 03 / MONOLITHIC BOOKING (CRISP WHITE + VIBRANT EMERALD CONTRAST) */
 .booking-monolith {
   display: grid;
   grid-template-columns: 0.92fr 1.08fr;
@@ -853,16 +866,15 @@ textarea {
   overflow: hidden;
   border: 1px solid var(--line-light);
   background: var(--white);
-  box-shadow: 0 20px 50px -28px rgba(15, 76, 56, 0.16);
+  box-shadow: 0 24px 56px -28px rgba(10, 94, 57, 0.22);
 }
 
 .booking-summary {
-  background: var(--sage-soft);
-  color: var(--ink);
+  background: linear-gradient(155deg, #118854 0%, #095936 100%);
+  color: #ffffff;
   padding: 52px;
   display: flex;
   flex-direction: column;
-  border-right: 1px solid var(--line-light);
 }
 
 .booking-heading {
@@ -872,18 +884,18 @@ textarea {
   font-weight: 600;
   letter-spacing: -0.025em;
   line-height: 1.12;
-  color: var(--obsidian);
+  color: #ffffff;
 }
 
 .booking-lead {
   margin: 0 0 34px;
   font-size: 15px;
-  color: var(--muted);
+  color: rgba(255, 255, 255, 0.85);
   line-height: 1.6;
 }
 
 .summary-grid {
-  border-top: 1px solid var(--line-light);
+  border-top: 1px solid var(--line-dark);
   margin-bottom: 36px;
 }
 
@@ -893,19 +905,19 @@ textarea {
   align-items: baseline;
   gap: 16px;
   padding: 14px 0;
-  border-bottom: 1px solid var(--line-light);
+  border-bottom: 1px solid var(--line-dark);
   font-size: 14px;
 }
 
 .summary-row span {
-  color: var(--muted);
+  color: rgba(255, 255, 255, 0.72);
   white-space: nowrap;
 }
 
 .summary-row strong {
   text-align: right;
   font-weight: 600;
-  color: var(--ink);
+  color: #ffffff;
   word-break: break-word;
 }
 
@@ -920,18 +932,18 @@ textarea {
   font-size: 11.5px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--muted);
+  color: rgba(255, 255, 255, 0.68);
 }
 
 .direct-phone {
   font-family: var(--font-display);
   font-size: 22px;
   font-weight: 700;
-  color: var(--obsidian);
+  color: var(--gold);
 }
 
 .direct-phone:hover {
-  color: var(--emerald);
+  color: var(--gold-hover);
 }
 
 .direct-links {
@@ -944,19 +956,19 @@ textarea {
 }
 
 .direct-links a {
-  color: var(--emerald);
+  color: #ffffff;
   font-weight: 600;
-  border-bottom: 1px solid rgba(19, 104, 75, 0.35);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
   padding-bottom: 1px;
 }
 
 .direct-links a:hover {
-  color: var(--obsidian);
-  border-bottom-color: var(--obsidian);
+  color: var(--gold);
+  border-bottom-color: var(--gold);
 }
 
 .direct-hours {
-  color: var(--muted);
+  color: rgba(255, 255, 255, 0.7);
 }
 
 .booking-form {
@@ -1138,8 +1150,8 @@ textarea {
   top: 50%;
   left: 50%;
   width: 14px;
-  height: 1.6px;
-  background: var(--obsidian);
+  height: 2px;
+  background: var(--emerald);
   transform: translate(-50%, -50%);
   transition: transform 0.2s ease, opacity 0.2s ease;
 }
@@ -1235,7 +1247,10 @@ textarea {
     border-right: 0;
     margin-right: 0;
     padding: 24px 0;
-    border-bottom: 1px solid var(--line-light);
+    border-bottom: 1px solid var(--line-dark);
+  }
+  .guarantee-item:last-child {
+    border-bottom: 0;
   }
 }
 
@@ -1315,10 +1330,10 @@ textarea {
     gap: 8px;
     padding: 6px;
     border-radius: 999px;
-    background: rgba(7, 30, 23, 0.94);
-    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(10, 94, 57, 0.96);
+    border: 1px solid rgba(255, 255, 255, 0.2);
     backdrop-filter: blur(12px);
-    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.34);
+    box-shadow: 0 14px 32px rgba(10, 94, 57, 0.35);
   }
   .mobile-bar-call,
   .mobile-bar-book {
