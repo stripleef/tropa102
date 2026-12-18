@@ -1,18 +1,18 @@
 :root {
-  --stone: #f8fbf9;
-  --stone-deep: #e6f2eb;
-  --sage-soft: #e5f5ec;
+  --stone: #f7f7f4;
+  --stone-deep: #e8ece7;
+  --sage-soft: #eaefe9;
   --white: #ffffff;
-  --obsidian: #0a5e39;
-  --obsidian-2: #0f7a4b;
-  --emerald: #0e8250;
-  --emerald-vivid: #139b60;
-  --gold: #f5bf2e;
-  --gold-hover: #fbd050;
-  --ink: #111c16;
-  --muted: #4b6156;
-  --line-light: rgba(14, 130, 80, 0.14);
-  --line-dark: rgba(255, 255, 255, 0.18);
+  --obsidian: #163828;
+  --obsidian-2: #1f4e38;
+  --emerald: #1f4e38;
+  --emerald-vivid: #286347;
+  --gold: #e8b030;
+  --gold-hover: #f0be4a;
+  --ink: #141916;
+  --muted: #545f59;
+  --line-light: rgba(22, 56, 40, 0.12);
+  --line-dark: rgba(255, 255, 255, 0.14);
   --radius: 18px;
   --radius-pill: 999px;
   --font-display: 'Geologica', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -89,11 +89,11 @@ textarea {
 
 .site-header.is-scrolled {
   padding: 12px 0;
-  background: rgba(10, 94, 57, 0.97);
+  background: rgba(22, 56, 40, 0.97);
   backdrop-filter: blur(14px);
   color: #ffffff;
-  border-bottom-color: rgba(255, 255, 255, 0.14);
-  box-shadow: 0 8px 24px -10px rgba(7, 30, 23, 0.35);
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 8px 24px -10px rgba(15, 36, 26, 0.35);
 }
 
 .header-inner {
@@ -211,7 +211,7 @@ textarea {
 .btn-header {
   border-color: rgba(255, 255, 255, 0.36);
   color: #ffffff;
-  background: rgba(7, 30, 23, 0.35);
+  background: rgba(22, 56, 40, 0.42);
   backdrop-filter: blur(8px);
 }
 
@@ -227,31 +227,29 @@ textarea {
 
 .btn-gold {
   background: var(--gold);
-  color: #121715;
+  color: #141916;
   padding: 15px 30px;
   border-radius: var(--radius-pill);
   font-size: 15px;
   font-weight: 600;
-  box-shadow: 0 12px 28px -10px rgba(242, 184, 48, 0.45);
+  box-shadow: 0 10px 26px -10px rgba(232, 176, 48, 0.4);
 }
 
 .btn-gold:hover {
   background: var(--gold-hover);
-  box-shadow: 0 14px 34px -8px rgba(242, 184, 48, 0.58);
+  box-shadow: 0 12px 30px -8px rgba(232, 176, 48, 0.5);
 }
 
 .btn-dark {
-  background: linear-gradient(135deg, var(--emerald-vivid) 0%, var(--obsidian) 100%);
+  background: var(--obsidian);
   color: #ffffff;
   padding: 15px 28px;
   border-radius: var(--radius-pill);
   font-size: 14.5px;
-  box-shadow: 0 10px 26px -10px rgba(14, 130, 80, 0.5);
 }
 
 .btn-dark:hover {
-  background: linear-gradient(135deg, #16b06d 0%, var(--emerald) 100%);
-  box-shadow: 0 14px 30px -8px rgba(14, 130, 80, 0.62);
+  background: var(--emerald);
 }
 
 .btn-full {
@@ -439,8 +437,8 @@ textarea {
   left: 0;
   right: 24px;
   bottom: -1px;
-  height: 3px;
-  background: var(--emerald-vivid);
+  height: 2.5px;
+  background: var(--obsidian);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
@@ -629,9 +627,9 @@ textarea {
   text-align: right;
 }
 
-/* GUARANTEES STRIP (VIBRANT EMERALD BAND) */
+/* GUARANTEES STRIP (MATTE BRITISH RACING GREEN) */
 .guarantees-strip {
-  background: linear-gradient(135deg, #108853 0%, #0a613b 100%);
+  background: var(--obsidian);
   color: #ffffff;
 }
 
@@ -740,7 +738,7 @@ textarea {
   color: var(--obsidian);
   padding-left: 18px;
   background: var(--sage-soft);
-  border-bottom-color: var(--emerald-vivid);
+  border-bottom-color: var(--obsidian);
 }
 
 .row-title {
@@ -799,7 +797,7 @@ textarea {
 .lookbook-photo-gradient {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(15, 76, 56, 0.04) 40%, rgba(10, 44, 33, 0.82) 100%);
+  background: linear-gradient(180deg, rgba(22, 56, 40, 0.04) 40%, rgba(15, 36, 26, 0.84) 100%);
 }
 
 .lookbook-photo-caption {
@@ -866,7 +864,7 @@ textarea {
   justify-self: start;
 }
 
-/* 03 / MONOLITHIC BOOKING (CRISP WHITE + VIBRANT EMERALD CONTRAST) */
+/* 03 / MONOLITHIC BOOKING (MATTE BRITISH RACING GREEN + WHITE) */
 .booking-monolith {
   display: grid;
   grid-template-columns: 0.92fr 1.08fr;
@@ -874,11 +872,11 @@ textarea {
   overflow: hidden;
   border: 1px solid var(--line-light);
   background: var(--white);
-  box-shadow: 0 24px 56px -28px rgba(10, 94, 57, 0.22);
+  box-shadow: 0 24px 56px -28px rgba(22, 56, 40, 0.22);
 }
 
 .booking-summary {
-  background: linear-gradient(155deg, #118854 0%, #095936 100%);
+  background: var(--obsidian);
   color: #ffffff;
   padding: 52px;
   display: flex;
@@ -1350,7 +1348,7 @@ textarea {
   .fleet-tab.is-active {
     background: var(--obsidian);
     color: #ffffff;
-    box-shadow: 0 4px 12px rgba(10, 94, 57, 0.25);
+    box-shadow: 0 4px 12px rgba(22, 56, 40, 0.24);
   }
   .fleet-showcase {
     gap: 22px;
