@@ -1,3 +1,28 @@
+// Always start at top on fresh open / refresh (prevent stale #booking hash jumps in Safari)
+if ('scrollRestoration' in history) {
+  history.scrollRestoration = 'manual';
+}
+if (window.location.hash) {
+  history.replaceState(null, '', window.location.pathname + window.location.search);
+}
+window.scrollTo(0, 0);
+
+// Smooth anchor scrolling without polluting URL hash
+document.querySelectorAll('a[href^="#"]').forEach((link) => {
+  link.addEventListener('click', (e) => {
+    const id = link.getAttribute('href').slice(1);
+    if (!id) return;
+    const target = document.getElementById(id);
+    if (!target) return;
+    e.preventDefault();
+    if (id === 'top') {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+
 const header = document.getElementById('siteHeader');
 
 // Sticky header transition
@@ -23,7 +48,7 @@ if ('IntersectionObserver' in window) {
         }
       });
     },
-    { threshold: 0.12 }
+    { threshold: 0.1 }
   );
   revealEls.forEach((el) => observer.observe(el));
 } else {
@@ -275,7 +300,6 @@ const ROUTES_DATA = {
   },
 };
 
-// Preload all 7 real route photos for instant hover switching
 Object.values(ROUTES_DATA).forEach((item) => {
   const pre = new Image();
   pre.src = item.photo;
@@ -319,55 +343,16 @@ routeRows.forEach((row) => {
   row.addEventListener('click', () => activateRoute(row.dataset.routeId));
 });
 
-// 03 / Booking & Live Summary Sync
+// 03 / Booking Pre-fill Actions
 const bookingSection = document.getElementById('booking');
 const bookingForm = document.getElementById('bookingForm');
 const busSelect = document.getElementById('busName');
 const routeInput = document.getElementById('route');
-const dateInput = document.getElementById('date');
-const passengersInput = document.getElementById('passengers');
-const commentInput = document.getElementById('comment');
-
-const ticketRoutePreview = document.getElementById('ticketRoutePreview');
-const ticketBusPreview = document.getElementById('ticketBusPreview');
-const ticketMetaPreview = document.getElementById('ticketMetaPreview');
-const ticketCommentWrap = document.getElementById('ticketCommentWrap');
-const ticketCommentPreview = document.getElementById('ticketCommentPreview');
-
-function syncBookingSummary() {
-  ticketRoutePreview.textContent = routeInput.value.trim() || 'Любой ваш маршрут из Уфы';
-  ticketBusPreview.textContent = busSelect.value || 'Любой подходящий';
-
-  const parts = [];
-  if (dateInput.value) {
-    parts.push(new Date(dateInput.value + 'T00:00:00').toLocaleDateString('ru-RU'));
-  }
-  if (passengersInput.value.trim()) {
-    parts.push(`${passengersInput.value.trim()} чел.`);
-  }
-  ticketMetaPreview.textContent = parts.length ? parts.join(' · ') : 'По согласованию';
-
-  const commentText = commentInput.value.trim();
-  if (commentText) {
-    ticketCommentWrap.style.display = 'flex';
-    ticketCommentPreview.textContent = commentText;
-  } else {
-    ticketCommentWrap.style.display = 'none';
-    ticketCommentPreview.textContent = '';
-  }
-}
-
-[routeInput, busSelect, dateInput, passengersInput, commentInput].forEach((el) => {
-  el?.addEventListener('input', syncBookingSummary);
-  el?.addEventListener('change', syncBookingSummary);
-});
-syncBookingSummary();
 
 selectShowcaseBusBtn?.addEventListener('click', () => {
   const val = selectShowcaseBusBtn.dataset.busValue;
   if (val && busSelect) {
     busSelect.value = val;
-    syncBookingSummary();
   }
   bookingSection.scrollIntoView({ behavior: 'smooth' });
   setTimeout(() => routeInput?.focus(), 450);
@@ -378,7 +363,6 @@ useRouteBtn?.addEventListener('click', () => {
   if (data) {
     routeInput.value = data.routeText;
     busSelect.value = data.busValue;
-    syncBookingSummary();
   }
   bookingSection.scrollIntoView({ behavior: 'smooth' });
   setTimeout(() => {
@@ -479,7 +463,7 @@ bookingForm.addEventListener('submit', async (e) => {
       const msg = encodeURIComponent(
         `Здравствуйте! Заявка ТРОПА 102:\nИмя: ${payload.fullName}\nТелефон: ${payload.phone}\nМаршрут: ${payload.route}\nАвтобус: ${payload.busName}${payload.comment ? `\nПожелания: ${payload.comment}` : ''}`
       );
-      formStatus.innerHTML = `Статическая версия: отправьте заявку напрямую в <a href="https://wa.me/79170000000?text=${msg}" target="_blank" rel="noopener" style="text-decoration:underline">WhatsApp</a> или <a href="https://t.me/tropa102_ufa" target="_blank" rel="noopener" style="text-decoration:underline">Telegram</a>.`;
+      formStatus.innerHTML = `Статическая версия: отправьте заявку напрямую в <a href="https://wa.me/79170000000?text=${msg}" target="_blank" rel="noopener" style="text-decoration:underline;color:#e8b030">WhatsApp</a> или <a href="https://t.me/tropa102_ufa" target="_blank" rel="noopener" style="text-decoration:underline;color:#e8b030">Telegram</a>.`;
       formStatus.classList.add('is-success');
       return;
     }
@@ -494,12 +478,11 @@ bookingForm.addEventListener('submit', async (e) => {
     formStatus.textContent = data.message || 'Заявка отправлена!';
     formStatus.classList.add('is-success');
     bookingForm.reset();
-    syncBookingSummary();
   } catch {
     formStatus.textContent = 'Ошибка сети. Попробуйте ещё раз или позвоните нам.';
     formStatus.classList.add('is-error');
   } finally {
     submitBtn.disabled = false;
-    submitBtn.textContent = 'Забронировать автобус →';
+    submitBtn.textContent = 'Отправить заявку →';
   }
 });

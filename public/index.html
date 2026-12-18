@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#163828" />
+    <meta name="theme-color" content="#11261C" />
     <title>ТРОПА · 102 — Поездки из Уфы по Башкирии и всей России</title>
     <meta
       name="description"
@@ -24,7 +24,7 @@
       href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=15" />
+    <link rel="stylesheet" href="./styles.css?v=16" />
   </head>
   <body>
     <header class="site-header" id="siteHeader">
@@ -96,8 +96,8 @@
         </div>
       </section>
 
-      <!-- 01 / FLAGSHIP FLEET SHOWCASE -->
-      <section class="section section-stone" id="fleet">
+      <!-- 01 / FLEET -->
+      <section class="section" id="fleet">
         <div class="container">
           <div class="section-head reveal">
             <div>
@@ -177,7 +177,7 @@
               <div class="showcase-actions">
                 <button
                   type="button"
-                  class="btn btn-dark"
+                  class="btn btn-gold"
                   id="selectShowcaseBusBtn"
                   data-bus-value="Volkswagen Crafter (до 20 мест, с прицепом)"
                 >
@@ -189,7 +189,7 @@
         </div>
       </section>
 
-      <!-- ARCHITECTURAL GUARANTEES STRIP -->
+      <!-- GUARANTEES -->
       <section class="guarantees-strip" aria-label="Условия работы">
         <div class="container">
           <div class="guarantees-grid reveal">
@@ -229,8 +229,8 @@
         </div>
       </section>
 
-      <!-- 02 / INTERACTIVE EDITORIAL PHOTO LOOKBOOK -->
-      <section class="section section-routes" id="routes">
+      <!-- 02 / ROUTES -->
+      <section class="section" id="routes">
         <div class="container">
           <div class="section-head section-head-routes reveal">
             <div>
@@ -305,7 +305,7 @@
                   Заброска группы с катамаранами, рафтами и палатками к старту
                   сплава по Белой и встреча машины на точке финиша.
                 </p>
-                <button type="button" class="btn btn-dark" id="useRouteBtn">
+                <button type="button" class="btn btn-gold" id="useRouteBtn">
                   Выбрать этот маршрут →
                 </button>
               </div>
@@ -314,52 +314,30 @@
         </div>
       </section>
 
-      <!-- 03 / MONOLITHIC EXECUTIVE BOOKING (NOW BEFORE FAQ, ZERO DASHED COUPON / BARCODE) -->
-      <section class="section section-stone" id="booking">
+      <!-- 03 / CLEAN BOOKING SECTION -->
+      <section class="section section-divider" id="booking">
         <div class="container">
-          <div class="booking-monolith reveal">
-            <div class="booking-summary">
-              <div class="section-index section-index-on-green">03 / БРОНИРОВАНИЕ</div>
-              <h2 class="booking-heading">Оформление трансфера</h2>
+          <div class="booking-layout reveal">
+            <div class="booking-intro">
+              <div class="section-index">03 / ЗАЯВКА</div>
+              <h2 class="section-title">Оставить заявку</h2>
               <p class="booking-lead">
-                Оставьте контакты и примерный маршрут — заявка сразу уйдёт в
-                Telegram диспетчеру, и мы перезвоним для точного расчёта. Поедем
-                по любому вашему маршруту по Башкирии и России.
+                Заполните контакты и напишите, куда нужно ехать — диспетчер
+                перезвонит, уточнит детали и назовёт точную стоимость.
               </p>
 
-              <div class="summary-grid">
-                <div class="summary-row">
-                  <span>Направление</span>
-                  <strong id="ticketRoutePreview">Любой ваш маршрут из Уфы</strong>
-                </div>
-                <div class="summary-row">
-                  <span>Транспорт</span>
-                  <strong id="ticketBusPreview">Любой подходящий</strong>
-                </div>
-                <div class="summary-row">
-                  <span>Дата и группа</span>
-                  <strong id="ticketMetaPreview">По согласованию</strong>
-                </div>
-                <div class="summary-row" id="ticketCommentWrap" style="display: none">
-                  <span>Пожелания</span>
-                  <strong id="ticketCommentPreview"></strong>
-                </div>
-              </div>
-
-              <div class="booking-direct">
-                <span class="direct-caption">Или свяжитесь напрямую</span>
+              <div class="direct-box">
+                <span class="direct-label">Или свяжитесь напрямую</span>
                 <a href="tel:+79170000000" class="direct-phone">+7 (917) 000-00-00</a>
-                <div class="direct-links">
-                  <a href="https://t.me/tropa102_ufa" target="_blank" rel="noopener">Telegram</a>
-                  <a href="https://wa.me/79170000000" target="_blank" rel="noopener">WhatsApp</a>
-                  <span class="direct-hours">г. Уфа · 08:00 — 22:00</span>
+                <div class="direct-actions">
+                  <a href="https://t.me/tropa102_ufa" target="_blank" rel="noopener" class="direct-chip">Telegram</a>
+                  <a href="https://wa.me/79170000000" target="_blank" rel="noopener" class="direct-chip">WhatsApp</a>
                 </div>
+                <span class="direct-hours">г. Уфа · ежедневно 08:00 — 22:00</span>
               </div>
             </div>
 
-            <form class="booking-form" id="bookingForm" novalidate>
-              <div class="form-title">Ваши контакты и маршрут</div>
-
+            <form class="booking-card" id="bookingForm" novalidate>
               <input
                 type="text"
                 name="website"
@@ -369,7 +347,7 @@
                 aria-hidden="true"
               />
 
-              <div class="u-field">
+              <div class="field">
                 <label for="fullName">Имя и фамилия</label>
                 <input
                   id="fullName"
@@ -380,7 +358,7 @@
                 />
               </div>
 
-              <div class="u-field">
+              <div class="field">
                 <label for="phone">Номер телефона</label>
                 <input
                   id="phone"
@@ -391,8 +369,8 @@
                 />
               </div>
 
-              <div class="u-field">
-                <label for="route">Маршрут (любой — по Башкирии и всей России)</label>
+              <div class="field">
+                <label for="route">Куда едем (любой маршрут по Башкирии и РФ)</label>
                 <input
                   id="route"
                   name="route"
@@ -402,7 +380,7 @@
                 />
               </div>
 
-              <div class="u-field">
+              <div class="field">
                 <label for="busName">Автобус</label>
                 <select id="busName" name="busName">
                   <option value="Любой подходящий">Любой подходящий</option>
@@ -418,12 +396,12 @@
                 </select>
               </div>
 
-              <div class="u-row">
-                <div class="u-field">
+              <div class="field-row">
+                <div class="field">
                   <label for="date">Примерная дата</label>
                   <input id="date" name="date" type="date" />
                 </div>
-                <div class="u-field">
+                <div class="field">
                   <label for="passengers">Человек</label>
                   <input
                     id="passengers"
@@ -436,18 +414,18 @@
                 </div>
               </div>
 
-              <div class="u-field">
+              <div class="field">
                 <label for="comment">Комментарии и пожелания</label>
                 <textarea
                   id="comment"
                   name="comment"
                   rows="2"
-                  placeholder="Куда именно ехать, откуда забрать по Уфе, нужно ли место под снаряжение..."
+                  placeholder="Откуда забрать по Уфе, нужно ли место под снаряжение..."
                 ></textarea>
               </div>
 
               <button type="submit" class="btn btn-gold btn-full btn-submit" id="submitBtn">
-                Забронировать автобус →
+                Отправить заявку →
               </button>
 
               <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
@@ -456,16 +434,16 @@
         </div>
       </section>
 
-      <!-- 04 / FAQ (NOW AFTER BOOKING, ABOVE FOOTER) -->
-      <section class="section section-faq" id="faq">
+      <!-- 04 / FAQ -->
+      <section class="section section-divider" id="faq">
         <div class="container faq-layout reveal">
           <div class="faq-intro">
             <div class="section-index">04 / ЧАСТЫЕ ВОПРОСЫ</div>
             <h2 class="section-title">Условия поездки и оплаты</h2>
             <p class="faq-lead">
               Коротко о главном перед заказом. Если нужно обсудить нестандартный
-              маршрут или поездку в другой регион — просто напишите об этом в
-              заявке выше.
+              маршрут или поездку в другой регион — напишите об этом в заявке
+              выше.
             </p>
           </div>
 
@@ -548,7 +526,7 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <a href="#top" class="brand brand-footer" aria-label="ТРОПА 102">
+        <a href="#top" class="brand" aria-label="ТРОПА 102">
           <svg class="brand-mark-svg" viewBox="0 0 28 28" fill="none" aria-hidden="true">
             <path d="M5 21C8.5 10 18.5 18 23 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
             <circle cx="5" cy="21" r="2.1" fill="currentColor" opacity="0.65"/>
@@ -565,6 +543,6 @@
       </div>
     </footer>
 
-    <script src="./app.js?v=13"></script>
+    <script src="./app.js?v=16"></script>
   </body>
 </html>
